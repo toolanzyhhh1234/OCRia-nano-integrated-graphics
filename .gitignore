@@ -1,0 +1,13 @@
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+data/
+results/
+build/
+dist/
+tools/PowerJoular/
+*.pyd
+*.pdb

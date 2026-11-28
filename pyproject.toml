@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ocria-igpu"
+version = "0.1.0"
+description = "Quality and integrated-graphics benchmarking for OCRia-nano-1"
+requires-python = ">=3.10"
+dependencies = [
+  "huggingface-hub>=0.30",
+  "jiwer>=3.0",
+  "liteparse==2.21.4",
+  "numpy>=1.26",
+  "parse-bench==2.2.4",
+  "pillow>=10.0",
+  "psutil>=6",
+  "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+directml = ["onnxruntime-directml==1.24.4"]
+openvino = ["onnxruntime>=1.23", "onnxruntime-ep-openvino"]
+dev = ["onnx>=1.16", "pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+ocria-igpu = "ocria_igpu.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ocria_igpu"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: native-model integration tests (OCRIA_IGPU_TEST_NATIVE=1)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["native", ".venv-*", "data", "results"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/ocria_igpu/report.py" = ["E501"]
+"tests/test_native_backend.py" = ["E501"]

@@ -1,0 +1,3066 @@
+{
+  "hardware": {
+    "cpu": "11th Gen Intel Core i7-11390H (4 cores, 8 logical processors)",
+    "gpu": "Intel Iris Xe Graphics (96 EUs, integrated)",
+    "driver": "32.0.101.7077",
+    "ram_gib": 31.7,
+    "discrete_gpu": "Not present; no discrete-GPU speed or power measurement made"
+  },
+  "model": "OCRia-nano-1 v1.0.0 via LiteParse 2.21.4",
+  "runtime": "ONNX Runtime DirectML 1.24.4 for all performance modes",
+  "performance": {
+    "cpu": {
+      "sampled_pages": 64,
+      "cold_first_page_seconds": 1.694685700116679,
+      "mean_page_latency_seconds": 1.1490293718707107,
+      "median_page_latency_seconds": 1.1214931500144303,
+      "p95_page_latency_seconds": 1.436925950006116,
+      "pages_per_second": 0.8700373817145002,
+      "process_cpu_seconds": 103.828125,
+      "peak_working_set_mib": 520.0625,
+      "average_process_gpu_utilisation_percent": 0.0,
+      "peak_process_gpu_utilisation_percent": 0.0,
+      "active_package_watts": 20.676601408450704,
+      "idle_package_watts": 18.43574,
+      "active_package_joules_per_page": 23.765320775352063,
+      "incremental_package_joules_per_page": 2.575606558008732,
+      "power_samples": 71,
+      "idle_power_samples": 5,
+      "deterministic_within_backend": true,
+      "output_sha256_by_page": {
+        "text/text_ocr__guyana": "359579f87090ec33ab29208704c9dad0dcaad528b643a65d906d9dca33df556a",
+        "text/text_ocr__plow": "27535a27d80154718628b8d6b9e4890a0257810fdc7919dc175b6e4834913bd9",
+        "text/text_ocr__polishlike": "fdfafb109da9ce336692ff6461a256d553f74887a4f5a40a72f563cc2ac12fda",
+        "text/text_ocr__routier": "f39e119e6fd3c474da499919c02bf22618cda94a02cdbadfa20ffd409926a42a",
+        "text/text_simple__motivational": "dea5b76108d9e800deffb82aa7c9c5f9cefd9cf6bb50a92cac08dd6e3504a2e5",
+        "text/text_simple__numberedline": "27a7eeb7d664da9d2343bd1dea1a0835d00cd660109b7f3144fc9909041edb01",
+        "text/text_simple__offering": "0812a24a94879e15ee96ea6df806e21572c25b13f8161aabc37be634caba2ded",
+        "text/text_simple__qmarks": "bf344dfbde05bdd317547dc7de0487569b29ff27f7c8a27b6b8e8ddb3c92a879"
+      }
+    },
+    "hybrid": {
+      "sampled_pages": 64,
+      "cold_first_page_seconds": 1.7379521001130342,
+      "mean_page_latency_seconds": 1.123824315622187,
+      "median_page_latency_seconds": 1.0968602498760447,
+      "p95_page_latency_seconds": 1.4663234101026317,
+      "pages_per_second": 0.8895135905749061,
+      "process_cpu_seconds": 86.71875,
+      "peak_working_set_mib": 777.2734375,
+      "average_process_gpu_utilisation_percent": 4.403076758302827,
+      "peak_process_gpu_utilisation_percent": 51.63570205353564,
+      "active_package_watts": 20.98006857142857,
+      "idle_package_watts": 17.259525,
+      "active_package_joules_per_page": 23.58596982914022,
+      "incremental_package_joules_per_page": 4.182666425753281,
+      "power_samples": 70,
+      "idle_power_samples": 4,
+      "deterministic_within_backend": true,
+      "output_sha256_by_page": {
+        "text/text_ocr__guyana": "359579f87090ec33ab29208704c9dad0dcaad528b643a65d906d9dca33df556a",
+        "text/text_ocr__plow": "27535a27d80154718628b8d6b9e4890a0257810fdc7919dc175b6e4834913bd9",
+        "text/text_ocr__polishlike": "fdfafb109da9ce336692ff6461a256d553f74887a4f5a40a72f563cc2ac12fda",
+        "text/text_ocr__routier": "f39e119e6fd3c474da499919c02bf22618cda94a02cdbadfa20ffd409926a42a",
+        "text/text_simple__motivational": "dea5b76108d9e800deffb82aa7c9c5f9cefd9cf6bb50a92cac08dd6e3504a2e5",
+        "text/text_simple__numberedline": "27a7eeb7d664da9d2343bd1dea1a0835d00cd660109b7f3144fc9909041edb01",
+        "text/text_simple__offering": "0812a24a94879e15ee96ea6df806e21572c25b13f8161aabc37be634caba2ded",
+        "text/text_simple__qmarks": "bf344dfbde05bdd317547dc7de0487569b29ff27f7c8a27b6b8e8ddb3c92a879"
+      }
+    },
+    "directml": {
+      "sampled_pages": 24,
+      "cold_first_page_seconds": 15.219830699963495,
+      "mean_page_latency_seconds": 2.709497162490152,
+      "median_page_latency_seconds": 2.6391839500283822,
+      "p95_page_latency_seconds": 3.875623860047199,
+      "pages_per_second": 0.36899392678899934,
+      "process_cpu_seconds": 30.75,
+      "peak_working_set_mib": 1259.71875,
+      "average_process_gpu_utilisation_percent": 43.25128259709455,
+      "peak_process_gpu_utilisation_percent": 100.0,
+      "active_package_watts": 23.5534,
+      "idle_package_watts": 17.918825,
+      "active_package_joules_per_page": 63.831589328346645,
+      "incremental_package_joules_per_page": 15.270146876449639,
+      "power_samples": 63,
+      "idle_power_samples": 4,
+      "deterministic_within_backend": true,
+      "output_sha256_by_page": {
+        "text/text_ocr__guyana": "0d4447b1148261f2146e737c5ee16818493c86cbb20930b6b73b935f706e99ae",
+        "text/text_ocr__plow": "78f33802a67e4730890a7c45b90a07346ea82d9bfba7cdb45f2c8a9a6fdf6a8b",
+        "text/text_ocr__polishlike": "9c601fc36ecd38e741003c7ed8fa22994356e7456999b8a95a133ad4712b2777",
+        "text/text_ocr__routier": "0b71ec91b02d153de6046fa1fd69a4274a11d89e9c191ab6494babbbd6ba0c22",
+        "text/text_simple__motivational": "2331282124d6c336c8826bdee0a492774cd4ff0fe92d59ced25dbc215b0f9585",
+        "text/text_simple__numberedline": "88a305c5ce907ed9d1d096d737692fc58dcd51283242b36b402ac44cacc30021",
+        "text/text_simple__offering": "719aa25c6dc8d6376c3f57e9ea2fd3267dee1bbdce5491bb77233f20662a6f35",
+        "text/text_simple__qmarks": "bf344dfbde05bdd317547dc7de0487569b29ff27f7c8a27b6b8e8ddb3c92a879"
+      }
+    }
+  },
+  "hybrid_vs_cpu": {
+    "mean_page_latency_seconds": -2.1935954698432014,
+    "p95_page_latency_seconds": 2.045857693389874,
+    "pages_per_second": 2.2385485117922155,
+    "process_cpu_seconds": -16.478555304740404,
+    "peak_working_set_mib": 49.45769739214037,
+    "active_package_watts": 1.4676839630609617,
+    "active_package_joules_per_page": -0.7546750490229126,
+    "incremental_package_joules_per_page": 62.39539431003034
+  },
+  "directml_vs_cpu": {
+    "mean_page_latency_seconds": 135.80747619000167,
+    "process_cpu_seconds": -70.38374717832957,
+    "peak_working_set_mib": 142.2244922485278,
+    "active_package_watts": 13.913304874047249,
+    "active_package_joules_per_page": 168.59132233783635
+  },
+  "quality": {
+    "cpu": {
+      "model": "OCRia-nano-1@1.0.0",
+      "pipeline": "LiteParse 2.21.4",
+      "scorer": "parse-bench 2.2.4 text_next",
+      "execution_mode": "cpu",
+      "native_extension": "native\\liteparse\\packages\\python\\liteparse\\_liteparse.pyd",
+      "onnxruntime_library": ".venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll",
+      "dataset_commit": "7db3b2727d237b3b08f7fdfc80380a45c6d9e3f7",
+      "summary": {
+        "pages": 32,
+        "text_next_score": 36.83169866428108,
+        "text_recall": 0.7602826453485133,
+        "micro_cer": 0.19121693591336766,
+        "micro_wer": 0.28720091773189116,
+        "macro_page_cer": 0.3530306712558511,
+        "median_page_cer": 0.19119234336790625,
+        "mean_latency_seconds": 1.4385778468786157,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 42.67480944500303,
+            "text_recall": 0.9421115522808667,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_handwritting": {
+            "pages": 4,
+            "text_next_score": 1.4880952380952384,
+            "text_recall": 0.5169617604617605,
+            "micro_cer": 0.4185946872322194,
+            "micro_wer": 0.5095541401273885
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 42.18843722041874,
+            "text_recall": 0.8586648353602517,
+            "micro_cer": 0.26046198699259926,
+            "micro_wer": 0.32087126137841354
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 37.2515474275045,
+            "text_recall": 0.9616941713548185,
+            "micro_cer": 0.1056487151605334,
+            "micro_wer": 0.16310914216673378
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.046900636269633,
+            "text_recall": 0.6744223025475328,
+            "micro_cer": 0.25913567184829495,
+            "micro_wer": 0.5195227765726681
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 41.06121258578557,
+            "text_recall": 0.920701627964646,
+            "micro_cer": 0.11954187544738726,
+            "micro_wer": 0.1865530303030303
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9854826905960083,
+            "micro_cer": 0.03493528826138112,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 19.77941176470588,
+            "text_recall": 0.2222222222222222,
+            "micro_cer": 0.8288770053475936,
+            "micro_wer": 0.8857142857142857
+          }
+        }
+      },
+      "printed_only": {
+        "pages": 28,
+        "text_next_score": 41.88078486802191,
+        "text_recall": 0.7950427717609065,
+        "micro_cer": 0.1787970980575708,
+        "micro_wer": 0.2719152290042911,
+        "macro_page_cer": 0.3429846560336463,
+        "median_page_cer": 0.19119234336790625,
+        "mean_latency_seconds": 1.4855941464359472,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 42.67480944500303,
+            "text_recall": 0.9421115522808667,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 42.18843722041874,
+            "text_recall": 0.8586648353602517,
+            "micro_cer": 0.26046198699259926,
+            "micro_wer": 0.32087126137841354
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 37.2515474275045,
+            "text_recall": 0.9616941713548185,
+            "micro_cer": 0.1056487151605334,
+            "micro_wer": 0.16310914216673378
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.046900636269633,
+            "text_recall": 0.6744223025475328,
+            "micro_cer": 0.25913567184829495,
+            "micro_wer": 0.5195227765726681
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 41.06121258578557,
+            "text_recall": 0.920701627964646,
+            "micro_cer": 0.11954187544738726,
+            "micro_wer": 0.1865530303030303
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9854826905960083,
+            "micro_cer": 0.03493528826138112,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 19.77941176470588,
+            "text_recall": 0.2222222222222222,
+            "micro_cer": 0.8288770053475936,
+            "micro_wer": 0.8857142857142857
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "text/text_dense__de",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.04445495388980847,
+            "wer": 0.08013937282229965,
+            "character_totals": {
+              "hits": 4063,
+              "substitutions": 59,
+              "deletions": 107,
+              "insertions": 22
+            },
+            "word_totals": {
+              "hits": 535,
+              "substitutions": 25,
+              "deletions": 14,
+              "insertions": 7
+            },
+            "reference_characters": 4229,
+            "hypothesis_characters": 4144,
+            "text_next_score": 29.666666666666664,
+            "text_recall": 0.904,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.9558040997944772
+        },
+        {
+          "id": "text/text_dense__leaflet",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.17760210803689064,
+            "wer": 0.1286231884057971,
+            "character_totals": {
+              "hits": 3185,
+              "substitutions": 44,
+              "deletions": 566,
+              "insertions": 64
+            },
+            "word_totals": {
+              "hits": 499,
+              "substitutions": 19,
+              "deletions": 34,
+              "insertions": 18
+            },
+            "reference_characters": 3795,
+            "hypothesis_characters": 3293,
+            "text_next_score": 46.70235934664247,
+            "text_recall": 0.9274047186932849,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.870721099898219
+        },
+        {
+          "id": "text/text_dense__paper_cn_trad",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.29554655870445345,
+            "wer": 2.4766355140186915,
+            "character_totals": {
+              "hits": 4342,
+              "substitutions": 223,
+              "deletions": 622,
+              "insertions": 688
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 99,
+              "deletions": 0,
+              "insertions": 166
+            },
+            "reference_characters": 5187,
+            "hypothesis_characters": 5253,
+            "text_next_score": 39.93273542600897,
+            "text_recall": 0.9504484304932735,
+            "text_order": 0.9025713611700873
+          },
+          "latency_seconds": 3.6030480000190437
+        },
+        {
+          "id": "text/text_dense__underline",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.2894736842105263,
+            "wer": 1.1904761904761905,
+            "character_totals": {
+              "hits": 1338,
+              "substitutions": 72,
+              "deletions": 376,
+              "insertions": 69
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 41,
+              "deletions": 0,
+              "insertions": 9
+            },
+            "reference_characters": 1786,
+            "hypothesis_characters": 1479,
+            "text_next_score": 54.397476340694006,
+            "text_recall": 0.9865930599369085,
+            "text_order": 0.9640287769784173
+          },
+          "latency_seconds": 1.5461011999286711
+        },
+        {
+          "id": "text/text_handwritting__address",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.1721311475409836,
+            "wer": 0.6296296296296297,
+            "character_totals": {
+              "hits": 105,
+              "substitutions": 9,
+              "deletions": 8,
+              "insertions": 4
+            },
+            "word_totals": {
+              "hits": 11,
+              "substitutions": 12,
+              "deletions": 4,
+              "insertions": 1
+            },
+            "reference_characters": 122,
+            "hypothesis_characters": 118,
+            "text_next_score": 5.952380952380953,
+            "text_recall": 0.47619047619047616,
+            "text_order": 1.0
+          },
+          "latency_seconds": 0.8698555999435484
+        },
+        {
+          "id": "text/text_handwritting__impossible",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.8484349258649094,
+            "wer": 0.9940119760479041,
+            "character_totals": {
+              "hits": 184,
+              "substitutions": 53,
+              "deletions": 977,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 63,
+              "deletions": 103,
+              "insertions": 0
+            },
+            "reference_characters": 1214,
+            "hypothesis_characters": 237,
+            "text_next_score": 0.0,
+            "text_recall": 0.027777777777777776,
+            "text_order": 0.75
+          },
+          "latency_seconds": 1.080100900027901
+        },
+        {
+          "id": "text/text_handwritting__manualunderline",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.12189512419503219,
+            "wer": 0.23696682464454977,
+            "character_totals": {
+              "hits": 1917,
+              "substitutions": 32,
+              "deletions": 225,
+              "insertions": 8
+            },
+            "word_totals": {
+              "hits": 325,
+              "substitutions": 36,
+              "deletions": 61,
+              "insertions": 3
+            },
+            "reference_characters": 2174,
+            "hypothesis_characters": 1957,
+            "text_next_score": 0.0,
+            "text_recall": 0.9093333333333333,
+            "text_order": 0.9970674486803519
+          },
+          "latency_seconds": 1.370587999932468
+        },
+        {
+          "id": "text/text_handwritting__signatures",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.5509499136442142,
+            "wer": 0.6923076923076923,
+            "character_totals": {
+              "hits": 641,
+              "substitutions": 164,
+              "deletions": 353,
+              "insertions": 121
+            },
+            "word_totals": {
+              "hits": 72,
+              "substitutions": 56,
+              "deletions": 41,
+              "insertions": 20
+            },
+            "reference_characters": 1158,
+            "hypothesis_characters": 926,
+            "text_next_score": 0.0,
+            "text_recall": 0.6545454545454545,
+            "text_order": 0.7592592592592593
+          },
+          "latency_seconds": 1.11731050000526
+        },
+        {
+          "id": "text/text_misc__2pages",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.15120170368116823,
+            "wer": 0.12337217272104181,
+            "character_totals": {
+              "hits": 8921,
+              "substitutions": 12,
+              "deletions": 928,
+              "insertions": 551
+            },
+            "word_totals": {
+              "hits": 1354,
+              "substitutions": 19,
+              "deletions": 86,
+              "insertions": 75
+            },
+            "reference_characters": 9861,
+            "hypothesis_characters": 9484,
+            "text_next_score": 74.13862718707941,
+            "text_recall": 0.9697173620457604,
+            "text_order": 0.9625260235947259
+          },
+          "latency_seconds": 2.466423299862072
+        },
+        {
+          "id": "text/text_misc__ikea3",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.6797646564404287,
+            "wer": 0.8433734939759037,
+            "character_totals": {
+              "hits": 1976,
+              "substitutions": 1906,
+              "deletions": 877,
+              "insertions": 452
+            },
+            "word_totals": {
+              "hits": 213,
+              "substitutions": 353,
+              "deletions": 98,
+              "insertions": 109
+            },
+            "reference_characters": 4759,
+            "hypothesis_characters": 4334,
+            "text_next_score": 20.96969111097745,
+            "text_recall": 0.9715568862275449,
+            "text_order": 0.49302325581395345
+          },
+          "latency_seconds": 2.1518097000662237
+        },
+        {
+          "id": "text/text_misc__json",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.3192399049881235,
+            "wer": 0.7261146496815286,
+            "character_totals": {
+              "hits": 1451,
+              "substitutions": 7,
+              "deletions": 647,
+              "insertions": 18
+            },
+            "word_totals": {
+              "hits": 52,
+              "substitutions": 30,
+              "deletions": 75,
+              "insertions": 9
+            },
+            "reference_characters": 2105,
+            "hypothesis_characters": 1476,
+            "text_next_score": 57.061579651941095,
+            "text_recall": 0.635,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.171161400154233
+        },
+        {
+          "id": "text/text_misc__mangle",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.07342908438061041,
+            "wer": 0.1670854271356784,
+            "character_totals": {
+              "hits": 5167,
+              "substitutions": 179,
+              "deletions": 224,
+              "insertions": 6
+            },
+            "word_totals": {
+              "hits": 666,
+              "substitutions": 110,
+              "deletions": 20,
+              "insertions": 3
+            },
+            "reference_characters": 5570,
+            "hypothesis_characters": 5352,
+            "text_next_score": 16.583850931677016,
+            "text_recall": 0.8583850931677018,
+            "text_order": 0.9985486211901307
+          },
+          "latency_seconds": 1.643285800004378
+        },
+        {
+          "id": "text/text_multicolumns__3colP",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.08125819134993446,
+            "wer": 0.15714285714285714,
+            "character_totals": {
+              "hits": 2848,
+              "substitutions": 28,
+              "deletions": 176,
+              "insertions": 44
+            },
+            "word_totals": {
+              "hits": 369,
+              "substitutions": 33,
+              "deletions": 18,
+              "insertions": 15
+            },
+            "reference_characters": 3052,
+            "hypothesis_characters": 2920,
+            "text_next_score": 31.916946608534058,
+            "text_recall": 0.9186602870813397,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.5334684001281857
+        },
+        {
+          "id": "text/text_multicolumns__3colceo",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.035629453681710214,
+            "wer": 0.046235138705416116,
+            "character_totals": {
+              "hits": 4904,
+              "substitutions": 9,
+              "deletions": 139,
+              "insertions": 32
+            },
+            "word_totals": {
+              "hits": 732,
+              "substitutions": 14,
+              "deletions": 11,
+              "insertions": 10
+            },
+            "reference_characters": 5052,
+            "hypothesis_characters": 4945,
+            "text_next_score": 78.83204134366926,
+            "text_recall": 0.9832041343669251,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.6235583000816405
+        },
+        {
+          "id": "text/text_multicolumns__article",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.2933951965065502,
+            "wer": 0.41714285714285715,
+            "character_totals": {
+              "hits": 2950,
+              "substitutions": 597,
+              "deletions": 117,
+              "insertions": 361
+            },
+            "word_totals": {
+              "hits": 432,
+              "substitutions": 25,
+              "deletions": 68,
+              "insertions": 126
+            },
+            "reference_characters": 3664,
+            "hypothesis_characters": 3908,
+            "text_next_score": 0.0,
+            "text_recall": 0.983177570093458,
+            "text_order": 0.864244741873805
+          },
+          "latency_seconds": 1.416128700133413
+        },
+        {
+          "id": "text/text_multicolumns__pap_2col",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.06012269938650307,
+            "wer": 0.1088348271446863,
+            "character_totals": {
+              "hits": 5414,
+              "substitutions": 32,
+              "deletions": 259,
+              "insertions": 52
+            },
+            "word_totals": {
+              "hits": 710,
+              "substitutions": 56,
+              "deletions": 15,
+              "insertions": 14
+            },
+            "reference_characters": 5705,
+            "hypothesis_characters": 5498,
+            "text_next_score": 38.257201757814684,
+            "text_recall": 0.9617346938775511,
+            "text_order": 0.9973474801061007
+          },
+          "latency_seconds": 1.769180400064215
+        },
+        {
+          "id": "text/text_multilang__arabic",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2744489289040671,
+            "wer": 0.43418467583497056,
+            "character_totals": {
+              "hits": 2641,
+              "substitutions": 122,
+              "deletions": 458,
+              "insertions": 304
+            },
+            "word_totals": {
+              "hits": 341,
+              "substitutions": 109,
+              "deletions": 59,
+              "insertions": 53
+            },
+            "reference_characters": 3221,
+            "hypothesis_characters": 3067,
+            "text_next_score": 0.0,
+            "text_recall": 0.7972166998011928,
+            "text_order": 0.9027431421446384
+          },
+          "latency_seconds": 1.28140960005112
+        },
+        {
+          "id": "text/text_multilang__french2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.3092304115322018,
+            "wer": 0.37632776934749623,
+            "character_totals": {
+              "hits": 3159,
+              "substitutions": 980,
+              "deletions": 162,
+              "insertions": 188
+            },
+            "word_totals": {
+              "hits": 532,
+              "substitutions": 9,
+              "deletions": 118,
+              "insertions": 121
+            },
+            "reference_characters": 4301,
+            "hypothesis_characters": 4327,
+            "text_next_score": 87.29386590584879,
+            "text_recall": 0.9971469329529244,
+            "text_order": 0.8166189111747851
+          },
+          "latency_seconds": 1.356174600077793
+        },
+        {
+          "id": "text/text_multilang__khazak",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.19830508474576272,
+            "wer": 0.6660447761194029,
+            "character_totals": {
+              "hits": 3444,
+              "substitutions": 458,
+              "deletions": 228,
+              "insertions": 133
+            },
+            "word_totals": {
+              "hits": 209,
+              "substitutions": 305,
+              "deletions": 22,
+              "insertions": 30
+            },
+            "reference_characters": 4130,
+            "hypothesis_characters": 4035,
+            "text_next_score": 0.0,
+            "text_recall": 0.41825095057034223,
+            "text_order": 0.9817351598173516
+          },
+          "latency_seconds": 1.6132346999365836
+        },
+        {
+          "id": "text/text_multilang__korean2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2377952755905512,
+            "wer": 0.9428571428571428,
+            "character_totals": {
+              "hits": 498,
+              "substitutions": 13,
+              "deletions": 124,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 38,
+              "deletions": 94,
+              "insertions": 0
+            },
+            "reference_characters": 635,
+            "hypothesis_characters": 525,
+            "text_next_score": 20.893736639229743,
+            "text_recall": 0.48507462686567165,
+            "text_order": 0.9714285714285714
+          },
+          "latency_seconds": 1.0840247999876738
+        },
+        {
+          "id": "text/text_ocr__guyana",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.2512147716229349,
+            "wer": 0.23723723723723725,
+            "character_totals": {
+              "hits": 1789,
+              "substitutions": 216,
+              "deletions": 53,
+              "insertions": 248
+            },
+            "word_totals": {
+              "hits": 289,
+              "substitutions": 23,
+              "deletions": 21,
+              "insertions": 35
+            },
+            "reference_characters": 2058,
+            "hypothesis_characters": 2253,
+            "text_next_score": 67.24485034314229,
+            "text_recall": 0.9759036144578314,
+            "text_order": 0.9444444444444444
+          },
+          "latency_seconds": 1.1826961000915617
+        },
+        {
+          "id": "text/text_ocr__plow",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.007890961262553802,
+            "wer": 0.03167420814479638,
+            "character_totals": {
+              "hits": 1390,
+              "substitutions": 3,
+              "deletions": 1,
+              "insertions": 7
+            },
+            "word_totals": {
+              "hits": 216,
+              "substitutions": 5,
+              "deletions": 0,
+              "insertions": 2
+            },
+            "reference_characters": 1394,
+            "hypothesis_characters": 1400,
+            "text_next_score": 83.0,
+            "text_recall": 0.9954954954954955,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.1698696000967175
+        },
+        {
+          "id": "text/text_ocr__polishlike",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.0365277180919639,
+            "wer": 0.2,
+            "character_totals": {
+              "hits": 2249,
+              "substitutions": 42,
+              "deletions": 36,
+              "insertions": 7
+            },
+            "word_totals": {
+              "hits": 271,
+              "substitutions": 46,
+              "deletions": 18,
+              "insertions": 3
+            },
+            "reference_characters": 2327,
+            "hypothesis_characters": 2298,
+            "text_next_score": 0.0,
+            "text_recall": 0.8833819241982507,
+            "text_order": 0.9966996699669967
+          },
+          "latency_seconds": 1.5658203000202775
+        },
+        {
+          "id": "text/text_ocr__routier",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.18407960199004975,
+            "wer": 0.2634730538922156,
+            "character_totals": {
+              "hits": 998,
+              "substitutions": 16,
+              "deletions": 192,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 127,
+              "substitutions": 16,
+              "deletions": 24,
+              "insertions": 4
+            },
+            "reference_characters": 1206,
+            "hypothesis_characters": 1028,
+            "text_next_score": 13.999999999999996,
+            "text_recall": 0.8280254777070064,
+            "text_order": 0.9923076923076923
+          },
+          "latency_seconds": 0.9782634999137372
+        },
+        {
+          "id": "text/text_simple__motivational",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.08650646950092422,
+            "wer": 0.11764705882352941,
+            "character_totals": {
+              "hits": 2492,
+              "substitutions": 42,
+              "deletions": 171,
+              "insertions": 21
+            },
+            "word_totals": {
+              "hits": 385,
+              "substitutions": 38,
+              "deletions": 2,
+              "insertions": 10
+            },
+            "reference_characters": 2705,
+            "hypothesis_characters": 2555,
+            "text_next_score": 82.63075722092114,
+            "text_recall": 0.9906542056074766,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.429758499842137
+        },
+        {
+          "id": "text/text_simple__numberedline",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.03641618497109827,
+            "wer": 0.05603448275862069,
+            "character_totals": {
+              "hits": 1667,
+              "substitutions": 2,
+              "deletions": 61,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 220,
+              "substitutions": 5,
+              "deletions": 7,
+              "insertions": 1
+            },
+            "reference_characters": 1730,
+            "hypothesis_characters": 1669,
+            "text_next_score": 65.0,
+            "text_recall": 0.9615384615384616,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.1853583001066
+        },
+        {
+          "id": "text/text_simple__offering",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.015915667631252583,
+            "wer": 0.03324468085106383,
+            "character_totals": {
+              "hits": 4761,
+              "substitutions": 16,
+              "deletions": 61,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 727,
+              "substitutions": 20,
+              "deletions": 5,
+              "insertions": 0
+            },
+            "reference_characters": 4838,
+            "hypothesis_characters": 4777,
+            "text_next_score": 91.99211238865125,
+            "text_recall": 0.9986666666666667,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.6097196999471635
+        },
+        {
+          "id": "text/text_simple__qmarks",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.006756756756756757,
+            "wer": 0.029045643153526972,
+            "character_totals": {
+              "hits": 1764,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 234,
+              "substitutions": 3,
+              "deletions": 4,
+              "insertions": 0
+            },
+            "reference_characters": 1776,
+            "hypothesis_characters": 1764,
+            "text_next_score": 93.02983037629168,
+            "text_recall": 0.9910714285714286,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.4111226999666542
+        },
+        {
+          "id": "text/text_sparse__blank",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 150,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "reference_characters": 150,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.816322400001809
+        },
+        {
+          "id": "text/text_sparse__conductivity",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 0.4573643410852713,
+            "wer": 0.45454545454545453,
+            "character_totals": {
+              "hits": 74,
+              "substitutions": 0,
+              "deletions": 55,
+              "insertions": 4
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 0,
+              "deletions": 3,
+              "insertions": 2
+            },
+            "reference_characters": 129,
+            "hypothesis_characters": 78,
+            "text_next_score": 79.11764705882352,
+            "text_recall": 0.8888888888888888,
+            "text_order": 1.0
+          },
+          "latency_seconds": 0.7657015000004321
+        },
+        {
+          "id": "text/text_sparse__guide",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 92,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0
+            },
+            "reference_characters": 92,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.5264250000473112
+        },
+        {
+          "id": "text/text_sparse__qa",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 3.0,
+            "wer": 3.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 3,
+              "deletions": 0,
+              "insertions": 6
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 1,
+              "deletions": 0,
+              "insertions": 2
+            },
+            "reference_characters": 3,
+            "hypothesis_characters": 9,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.8700443999841809
+        }
+      ]
+    },
+    "hybrid": {
+      "model": "OCRia-nano-1@1.0.0",
+      "pipeline": "LiteParse 2.21.4",
+      "scorer": "parse-bench 2.2.4 text_next",
+      "execution_mode": "hybrid",
+      "native_extension": "native\\liteparse\\packages\\python\\liteparse\\_liteparse.pyd",
+      "onnxruntime_library": ".venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll",
+      "dataset_commit": "7db3b2727d237b3b08f7fdfc80380a45c6d9e3f7",
+      "summary": {
+        "pages": 32,
+        "text_next_score": 36.83169866428108,
+        "text_recall": 0.7602826453485133,
+        "micro_cer": 0.19121693591336766,
+        "micro_wer": 0.28720091773189116,
+        "macro_page_cer": 0.3530306712558511,
+        "median_page_cer": 0.19119234336790625,
+        "mean_latency_seconds": 1.492330865599797,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 42.67480944500303,
+            "text_recall": 0.9421115522808667,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_handwritting": {
+            "pages": 4,
+            "text_next_score": 1.4880952380952384,
+            "text_recall": 0.5169617604617605,
+            "micro_cer": 0.4185946872322194,
+            "micro_wer": 0.5095541401273885
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 42.18843722041874,
+            "text_recall": 0.8586648353602517,
+            "micro_cer": 0.26046198699259926,
+            "micro_wer": 0.32087126137841354
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 37.2515474275045,
+            "text_recall": 0.9616941713548185,
+            "micro_cer": 0.1056487151605334,
+            "micro_wer": 0.16310914216673378
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.046900636269633,
+            "text_recall": 0.6744223025475328,
+            "micro_cer": 0.25913567184829495,
+            "micro_wer": 0.5195227765726681
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 41.06121258578557,
+            "text_recall": 0.920701627964646,
+            "micro_cer": 0.11954187544738726,
+            "micro_wer": 0.1865530303030303
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9854826905960083,
+            "micro_cer": 0.03493528826138112,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 19.77941176470588,
+            "text_recall": 0.2222222222222222,
+            "micro_cer": 0.8288770053475936,
+            "micro_wer": 0.8857142857142857
+          }
+        }
+      },
+      "printed_only": {
+        "pages": 28,
+        "text_next_score": 41.88078486802191,
+        "text_recall": 0.7950427717609065,
+        "micro_cer": 0.1787970980575708,
+        "micro_wer": 0.2719152290042911,
+        "macro_page_cer": 0.3429846560336463,
+        "median_page_cer": 0.19119234336790625,
+        "mean_latency_seconds": 1.535012899972831,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 42.67480944500303,
+            "text_recall": 0.9421115522808667,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 42.18843722041874,
+            "text_recall": 0.8586648353602517,
+            "micro_cer": 0.26046198699259926,
+            "micro_wer": 0.32087126137841354
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 37.2515474275045,
+            "text_recall": 0.9616941713548185,
+            "micro_cer": 0.1056487151605334,
+            "micro_wer": 0.16310914216673378
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.046900636269633,
+            "text_recall": 0.6744223025475328,
+            "micro_cer": 0.25913567184829495,
+            "micro_wer": 0.5195227765726681
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 41.06121258578557,
+            "text_recall": 0.920701627964646,
+            "micro_cer": 0.11954187544738726,
+            "micro_wer": 0.1865530303030303
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9854826905960083,
+            "micro_cer": 0.03493528826138112,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 19.77941176470588,
+            "text_recall": 0.2222222222222222,
+            "micro_cer": 0.8288770053475936,
+            "micro_wer": 0.8857142857142857
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "text/text_dense__de",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.04445495388980847,
+            "wer": 0.08013937282229965,
+            "character_totals": {
+              "hits": 4063,
+              "substitutions": 59,
+              "deletions": 107,
+              "insertions": 22
+            },
+            "word_totals": {
+              "hits": 535,
+              "substitutions": 25,
+              "deletions": 14,
+              "insertions": 7
+            },
+            "reference_characters": 4229,
+            "hypothesis_characters": 4144,
+            "text_next_score": 29.666666666666664,
+            "text_recall": 0.904,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.1543023998383433
+        },
+        {
+          "id": "text/text_dense__leaflet",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.17760210803689064,
+            "wer": 0.1286231884057971,
+            "character_totals": {
+              "hits": 3185,
+              "substitutions": 44,
+              "deletions": 566,
+              "insertions": 64
+            },
+            "word_totals": {
+              "hits": 499,
+              "substitutions": 19,
+              "deletions": 34,
+              "insertions": 18
+            },
+            "reference_characters": 3795,
+            "hypothesis_characters": 3293,
+            "text_next_score": 46.70235934664247,
+            "text_recall": 0.9274047186932849,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.457315000006929
+        },
+        {
+          "id": "text/text_dense__paper_cn_trad",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.29554655870445345,
+            "wer": 2.4766355140186915,
+            "character_totals": {
+              "hits": 4342,
+              "substitutions": 223,
+              "deletions": 622,
+              "insertions": 688
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 99,
+              "deletions": 0,
+              "insertions": 166
+            },
+            "reference_characters": 5187,
+            "hypothesis_characters": 5253,
+            "text_next_score": 39.93273542600897,
+            "text_recall": 0.9504484304932735,
+            "text_order": 0.9025713611700873
+          },
+          "latency_seconds": 4.0005222000181675
+        },
+        {
+          "id": "text/text_dense__underline",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.2894736842105263,
+            "wer": 1.1904761904761905,
+            "character_totals": {
+              "hits": 1338,
+              "substitutions": 72,
+              "deletions": 376,
+              "insertions": 69
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 41,
+              "deletions": 0,
+              "insertions": 9
+            },
+            "reference_characters": 1786,
+            "hypothesis_characters": 1479,
+            "text_next_score": 54.397476340694006,
+            "text_recall": 0.9865930599369085,
+            "text_order": 0.9640287769784173
+          },
+          "latency_seconds": 1.5486761999782175
+        },
+        {
+          "id": "text/text_handwritting__address",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.1721311475409836,
+            "wer": 0.6296296296296297,
+            "character_totals": {
+              "hits": 105,
+              "substitutions": 9,
+              "deletions": 8,
+              "insertions": 4
+            },
+            "word_totals": {
+              "hits": 11,
+              "substitutions": 12,
+              "deletions": 4,
+              "insertions": 1
+            },
+            "reference_characters": 122,
+            "hypothesis_characters": 118,
+            "text_next_score": 5.952380952380953,
+            "text_recall": 0.47619047619047616,
+            "text_order": 1.0
+          },
+          "latency_seconds": 0.8716996000148356
+        },
+        {
+          "id": "text/text_handwritting__impossible",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.8484349258649094,
+            "wer": 0.9940119760479041,
+            "character_totals": {
+              "hits": 184,
+              "substitutions": 53,
+              "deletions": 977,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 63,
+              "deletions": 103,
+              "insertions": 0
+            },
+            "reference_characters": 1214,
+            "hypothesis_characters": 237,
+            "text_next_score": 0.0,
+            "text_recall": 0.027777777777777776,
+            "text_order": 0.75
+          },
+          "latency_seconds": 1.0634508000221103
+        },
+        {
+          "id": "text/text_handwritting__manualunderline",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.12189512419503219,
+            "wer": 0.23696682464454977,
+            "character_totals": {
+              "hits": 1917,
+              "substitutions": 32,
+              "deletions": 225,
+              "insertions": 8
+            },
+            "word_totals": {
+              "hits": 325,
+              "substitutions": 36,
+              "deletions": 61,
+              "insertions": 3
+            },
+            "reference_characters": 2174,
+            "hypothesis_characters": 1957,
+            "text_next_score": 0.0,
+            "text_recall": 0.9093333333333333,
+            "text_order": 0.9970674486803519
+          },
+          "latency_seconds": 1.4050179000478238
+        },
+        {
+          "id": "text/text_handwritting__signatures",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.5509499136442142,
+            "wer": 0.6923076923076923,
+            "character_totals": {
+              "hits": 641,
+              "substitutions": 164,
+              "deletions": 353,
+              "insertions": 121
+            },
+            "word_totals": {
+              "hits": 72,
+              "substitutions": 56,
+              "deletions": 41,
+              "insertions": 20
+            },
+            "reference_characters": 1158,
+            "hypothesis_characters": 926,
+            "text_next_score": 0.0,
+            "text_recall": 0.6545454545454545,
+            "text_order": 0.7592592592592593
+          },
+          "latency_seconds": 1.4340581998694688
+        },
+        {
+          "id": "text/text_misc__2pages",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.15120170368116823,
+            "wer": 0.12337217272104181,
+            "character_totals": {
+              "hits": 8921,
+              "substitutions": 12,
+              "deletions": 928,
+              "insertions": 551
+            },
+            "word_totals": {
+              "hits": 1354,
+              "substitutions": 19,
+              "deletions": 86,
+              "insertions": 75
+            },
+            "reference_characters": 9861,
+            "hypothesis_characters": 9484,
+            "text_next_score": 74.13862718707941,
+            "text_recall": 0.9697173620457604,
+            "text_order": 0.9625260235947259
+          },
+          "latency_seconds": 2.304206700064242
+        },
+        {
+          "id": "text/text_misc__ikea3",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.6797646564404287,
+            "wer": 0.8433734939759037,
+            "character_totals": {
+              "hits": 1976,
+              "substitutions": 1906,
+              "deletions": 877,
+              "insertions": 452
+            },
+            "word_totals": {
+              "hits": 213,
+              "substitutions": 353,
+              "deletions": 98,
+              "insertions": 109
+            },
+            "reference_characters": 4759,
+            "hypothesis_characters": 4334,
+            "text_next_score": 20.96969111097745,
+            "text_recall": 0.9715568862275449,
+            "text_order": 0.49302325581395345
+          },
+          "latency_seconds": 2.7860333998687565
+        },
+        {
+          "id": "text/text_misc__json",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.3192399049881235,
+            "wer": 0.7261146496815286,
+            "character_totals": {
+              "hits": 1451,
+              "substitutions": 7,
+              "deletions": 647,
+              "insertions": 18
+            },
+            "word_totals": {
+              "hits": 52,
+              "substitutions": 30,
+              "deletions": 75,
+              "insertions": 9
+            },
+            "reference_characters": 2105,
+            "hypothesis_characters": 1476,
+            "text_next_score": 57.061579651941095,
+            "text_recall": 0.635,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.156324899988249
+        },
+        {
+          "id": "text/text_misc__mangle",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.07342908438061041,
+            "wer": 0.1670854271356784,
+            "character_totals": {
+              "hits": 5167,
+              "substitutions": 179,
+              "deletions": 224,
+              "insertions": 6
+            },
+            "word_totals": {
+              "hits": 666,
+              "substitutions": 110,
+              "deletions": 20,
+              "insertions": 3
+            },
+            "reference_characters": 5570,
+            "hypothesis_characters": 5352,
+            "text_next_score": 16.583850931677016,
+            "text_recall": 0.8583850931677018,
+            "text_order": 0.9985486211901307
+          },
+          "latency_seconds": 1.5713088000193238
+        },
+        {
+          "id": "text/text_multicolumns__3colP",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.08125819134993446,
+            "wer": 0.15714285714285714,
+            "character_totals": {
+              "hits": 2848,
+              "substitutions": 28,
+              "deletions": 176,
+              "insertions": 44
+            },
+            "word_totals": {
+              "hits": 369,
+              "substitutions": 33,
+              "deletions": 18,
+              "insertions": 15
+            },
+            "reference_characters": 3052,
+            "hypothesis_characters": 2920,
+            "text_next_score": 31.916946608534058,
+            "text_recall": 0.9186602870813397,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.7744897999800742
+        },
+        {
+          "id": "text/text_multicolumns__3colceo",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.035629453681710214,
+            "wer": 0.046235138705416116,
+            "character_totals": {
+              "hits": 4904,
+              "substitutions": 9,
+              "deletions": 139,
+              "insertions": 32
+            },
+            "word_totals": {
+              "hits": 732,
+              "substitutions": 14,
+              "deletions": 11,
+              "insertions": 10
+            },
+            "reference_characters": 5052,
+            "hypothesis_characters": 4945,
+            "text_next_score": 78.83204134366926,
+            "text_recall": 0.9832041343669251,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.5254647000692785
+        },
+        {
+          "id": "text/text_multicolumns__article",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.2933951965065502,
+            "wer": 0.41714285714285715,
+            "character_totals": {
+              "hits": 2950,
+              "substitutions": 597,
+              "deletions": 117,
+              "insertions": 361
+            },
+            "word_totals": {
+              "hits": 432,
+              "substitutions": 25,
+              "deletions": 68,
+              "insertions": 126
+            },
+            "reference_characters": 3664,
+            "hypothesis_characters": 3908,
+            "text_next_score": 0.0,
+            "text_recall": 0.983177570093458,
+            "text_order": 0.864244741873805
+          },
+          "latency_seconds": 1.3675359999760985
+        },
+        {
+          "id": "text/text_multicolumns__pap_2col",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.06012269938650307,
+            "wer": 0.1088348271446863,
+            "character_totals": {
+              "hits": 5414,
+              "substitutions": 32,
+              "deletions": 259,
+              "insertions": 52
+            },
+            "word_totals": {
+              "hits": 710,
+              "substitutions": 56,
+              "deletions": 15,
+              "insertions": 14
+            },
+            "reference_characters": 5705,
+            "hypothesis_characters": 5498,
+            "text_next_score": 38.257201757814684,
+            "text_recall": 0.9617346938775511,
+            "text_order": 0.9973474801061007
+          },
+          "latency_seconds": 1.6839414997957647
+        },
+        {
+          "id": "text/text_multilang__arabic",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2744489289040671,
+            "wer": 0.43418467583497056,
+            "character_totals": {
+              "hits": 2641,
+              "substitutions": 122,
+              "deletions": 458,
+              "insertions": 304
+            },
+            "word_totals": {
+              "hits": 341,
+              "substitutions": 109,
+              "deletions": 59,
+              "insertions": 53
+            },
+            "reference_characters": 3221,
+            "hypothesis_characters": 3067,
+            "text_next_score": 0.0,
+            "text_recall": 0.7972166998011928,
+            "text_order": 0.9027431421446384
+          },
+          "latency_seconds": 1.263222400099039
+        },
+        {
+          "id": "text/text_multilang__french2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.3092304115322018,
+            "wer": 0.37632776934749623,
+            "character_totals": {
+              "hits": 3159,
+              "substitutions": 980,
+              "deletions": 162,
+              "insertions": 188
+            },
+            "word_totals": {
+              "hits": 532,
+              "substitutions": 9,
+              "deletions": 118,
+              "insertions": 121
+            },
+            "reference_characters": 4301,
+            "hypothesis_characters": 4327,
+            "text_next_score": 87.29386590584879,
+            "text_recall": 0.9971469329529244,
+            "text_order": 0.8166189111747851
+          },
+          "latency_seconds": 1.2754021000582725
+        },
+        {
+          "id": "text/text_multilang__khazak",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.19830508474576272,
+            "wer": 0.6660447761194029,
+            "character_totals": {
+              "hits": 3444,
+              "substitutions": 458,
+              "deletions": 228,
+              "insertions": 133
+            },
+            "word_totals": {
+              "hits": 209,
+              "substitutions": 305,
+              "deletions": 22,
+              "insertions": 30
+            },
+            "reference_characters": 4130,
+            "hypothesis_characters": 4035,
+            "text_next_score": 0.0,
+            "text_recall": 0.41825095057034223,
+            "text_order": 0.9817351598173516
+          },
+          "latency_seconds": 1.4381045000627637
+        },
+        {
+          "id": "text/text_multilang__korean2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2377952755905512,
+            "wer": 0.9428571428571428,
+            "character_totals": {
+              "hits": 498,
+              "substitutions": 13,
+              "deletions": 124,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 38,
+              "deletions": 94,
+              "insertions": 0
+            },
+            "reference_characters": 635,
+            "hypothesis_characters": 525,
+            "text_next_score": 20.893736639229743,
+            "text_recall": 0.48507462686567165,
+            "text_order": 0.9714285714285714
+          },
+          "latency_seconds": 1.0894749998115003
+        },
+        {
+          "id": "text/text_ocr__guyana",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.2512147716229349,
+            "wer": 0.23723723723723725,
+            "character_totals": {
+              "hits": 1789,
+              "substitutions": 216,
+              "deletions": 53,
+              "insertions": 248
+            },
+            "word_totals": {
+              "hits": 289,
+              "substitutions": 23,
+              "deletions": 21,
+              "insertions": 35
+            },
+            "reference_characters": 2058,
+            "hypothesis_characters": 2253,
+            "text_next_score": 67.24485034314229,
+            "text_recall": 0.9759036144578314,
+            "text_order": 0.9444444444444444
+          },
+          "latency_seconds": 1.2453996997792274
+        },
+        {
+          "id": "text/text_ocr__plow",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.007890961262553802,
+            "wer": 0.03167420814479638,
+            "character_totals": {
+              "hits": 1390,
+              "substitutions": 3,
+              "deletions": 1,
+              "insertions": 7
+            },
+            "word_totals": {
+              "hits": 216,
+              "substitutions": 5,
+              "deletions": 0,
+              "insertions": 2
+            },
+            "reference_characters": 1394,
+            "hypothesis_characters": 1400,
+            "text_next_score": 83.0,
+            "text_recall": 0.9954954954954955,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.0189799000509083
+        },
+        {
+          "id": "text/text_ocr__polishlike",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.0365277180919639,
+            "wer": 0.2,
+            "character_totals": {
+              "hits": 2249,
+              "substitutions": 42,
+              "deletions": 36,
+              "insertions": 7
+            },
+            "word_totals": {
+              "hits": 271,
+              "substitutions": 46,
+              "deletions": 18,
+              "insertions": 3
+            },
+            "reference_characters": 2327,
+            "hypothesis_characters": 2298,
+            "text_next_score": 0.0,
+            "text_recall": 0.8833819241982507,
+            "text_order": 0.9966996699669967
+          },
+          "latency_seconds": 1.477268299786374
+        },
+        {
+          "id": "text/text_ocr__routier",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.18407960199004975,
+            "wer": 0.2634730538922156,
+            "character_totals": {
+              "hits": 998,
+              "substitutions": 16,
+              "deletions": 192,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 127,
+              "substitutions": 16,
+              "deletions": 24,
+              "insertions": 4
+            },
+            "reference_characters": 1206,
+            "hypothesis_characters": 1028,
+            "text_next_score": 13.999999999999996,
+            "text_recall": 0.8280254777070064,
+            "text_order": 0.9923076923076923
+          },
+          "latency_seconds": 0.92859230004251
+        },
+        {
+          "id": "text/text_simple__motivational",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.08650646950092422,
+            "wer": 0.11764705882352941,
+            "character_totals": {
+              "hits": 2492,
+              "substitutions": 42,
+              "deletions": 171,
+              "insertions": 21
+            },
+            "word_totals": {
+              "hits": 385,
+              "substitutions": 38,
+              "deletions": 2,
+              "insertions": 10
+            },
+            "reference_characters": 2705,
+            "hypothesis_characters": 2555,
+            "text_next_score": 82.63075722092114,
+            "text_recall": 0.9906542056074766,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.2070069001056254
+        },
+        {
+          "id": "text/text_simple__numberedline",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.03641618497109827,
+            "wer": 0.05603448275862069,
+            "character_totals": {
+              "hits": 1667,
+              "substitutions": 2,
+              "deletions": 61,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 220,
+              "substitutions": 5,
+              "deletions": 7,
+              "insertions": 1
+            },
+            "reference_characters": 1730,
+            "hypothesis_characters": 1669,
+            "text_next_score": 65.0,
+            "text_recall": 0.9615384615384616,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.198105099843815
+        },
+        {
+          "id": "text/text_simple__offering",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.015915667631252583,
+            "wer": 0.03324468085106383,
+            "character_totals": {
+              "hits": 4761,
+              "substitutions": 16,
+              "deletions": 61,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 727,
+              "substitutions": 20,
+              "deletions": 5,
+              "insertions": 0
+            },
+            "reference_characters": 4838,
+            "hypothesis_characters": 4777,
+            "text_next_score": 91.99211238865125,
+            "text_recall": 0.9986666666666667,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.5626586000435054
+        },
+        {
+          "id": "text/text_simple__qmarks",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.006756756756756757,
+            "wer": 0.029045643153526972,
+            "character_totals": {
+              "hits": 1764,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 234,
+              "substitutions": 3,
+              "deletions": 4,
+              "insertions": 0
+            },
+            "reference_characters": 1776,
+            "hypothesis_characters": 1764,
+            "text_next_score": 93.02983037629168,
+            "text_recall": 0.9910714285714286,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.1980999999213964
+        },
+        {
+          "id": "text/text_sparse__blank",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 150,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "reference_characters": 150,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.7788854001555592
+        },
+        {
+          "id": "text/text_sparse__conductivity",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 0.4573643410852713,
+            "wer": 0.45454545454545453,
+            "character_totals": {
+              "hits": 74,
+              "substitutions": 0,
+              "deletions": 55,
+              "insertions": 4
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 0,
+              "deletions": 3,
+              "insertions": 2
+            },
+            "reference_characters": 129,
+            "hypothesis_characters": 78,
+            "text_next_score": 79.11764705882352,
+            "text_recall": 0.8888888888888888,
+            "text_order": 1.0
+          },
+          "latency_seconds": 0.7952841001097113
+        },
+        {
+          "id": "text/text_sparse__guide",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 92,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0
+            },
+            "reference_characters": 92,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.8638903999235481
+        },
+        {
+          "id": "text/text_sparse__qa",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 3.0,
+            "wer": 3.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 3,
+              "deletions": 0,
+              "insertions": 6
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 1,
+              "deletions": 0,
+              "insertions": 2
+            },
+            "reference_characters": 3,
+            "hypothesis_characters": 9,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 1.3098648998420686
+        }
+      ]
+    },
+    "directml": {
+      "model": "OCRia-nano-1@1.0.0",
+      "pipeline": "LiteParse 2.21.4",
+      "scorer": "parse-bench 2.2.4 text_next",
+      "execution_mode": "directml",
+      "native_extension": "native\\liteparse\\packages\\python\\liteparse\\_liteparse.pyd",
+      "onnxruntime_library": ".venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll",
+      "dataset_commit": "7db3b2727d237b3b08f7fdfc80380a45c6d9e3f7",
+      "summary": {
+        "pages": 32,
+        "text_next_score": 40.01648246418207,
+        "text_recall": 0.7910502861315591,
+        "micro_cer": 0.19148322385939998,
+        "micro_wer": 0.28761061946902655,
+        "macro_page_cer": 0.25865990019241875,
+        "median_page_cer": 0.18208463610799758,
+        "mean_latency_seconds": 3.1962232500009122,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 43.100701762002416,
+            "text_recall": 0.9400837240896992,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_handwritting": {
+            "pages": 4,
+            "text_next_score": 11.726190476190478,
+            "text_recall": 0.54661544011544,
+            "micro_cer": 0.41602399314481575,
+            "micro_wer": 0.5044585987261146
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 38.36131484685308,
+            "text_recall": 0.8591177164951507,
+            "micro_cer": 0.26158331464453916,
+            "micro_wer": 0.32217165149544863
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 31.429685883414564,
+            "text_recall": 0.934091361684691,
+            "micro_cer": 0.10559148400389172,
+            "micro_wer": 0.16472009665726944
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.760167398038533,
+            "text_recall": 0.6758481580608408,
+            "micro_cer": 0.260275087490844,
+            "micro_wer": 0.5189804772234273
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 39.81121258578557,
+            "text_recall": 0.9138725997200452,
+            "micro_cer": 0.12068718682891912,
+            "micro_wer": 0.19128787878787878
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9865510666643844,
+            "micro_cer": 0.03484478233324283,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 44.779411764705884,
+            "text_recall": 0.4722222222222222,
+            "micro_cer": 0.8048128342245989,
+            "micro_wer": 0.8
+          }
+        }
+      },
+      "printed_only": {
+        "pages": 28,
+        "text_next_score": 44.05795274818087,
+        "text_recall": 0.8259695498481475,
+        "micro_cer": 0.17921834776503628,
+        "micro_wer": 0.2727033890883615,
+        "macro_page_cer": 0.23626642500727504,
+        "median_page_cer": 0.18208463610799758,
+        "mean_latency_seconds": 3.2726470607116687,
+        "by_category": {
+          "text_dense": {
+            "pages": 4,
+            "text_next_score": 43.100701762002416,
+            "text_recall": 0.9400837240896992,
+            "micro_cer": 0.1941721677668867,
+            "micro_wer": 0.3388235294117647
+          },
+          "text_misc": {
+            "pages": 4,
+            "text_next_score": 38.36131484685308,
+            "text_recall": 0.8591177164951507,
+            "micro_cer": 0.26158331464453916,
+            "micro_wer": 0.32217165149544863
+          },
+          "text_multicolumns": {
+            "pages": 4,
+            "text_next_score": 31.429685883414564,
+            "text_recall": 0.934091361684691,
+            "micro_cer": 0.10559148400389172,
+            "micro_wer": 0.16472009665726944
+          },
+          "text_multilang": {
+            "pages": 4,
+            "text_next_score": 27.760167398038533,
+            "text_recall": 0.6758481580608408,
+            "micro_cer": 0.260275087490844,
+            "micro_wer": 0.5189804772234273
+          },
+          "text_ocr": {
+            "pages": 4,
+            "text_next_score": 39.81121258578557,
+            "text_recall": 0.9138725997200452,
+            "micro_cer": 0.12068718682891912,
+            "micro_wer": 0.19128787878787878
+          },
+          "text_simple": {
+            "pages": 4,
+            "text_next_score": 83.16317499646601,
+            "text_recall": 0.9865510666643844,
+            "micro_cer": 0.03484478233324283,
+            "micro_wer": 0.05757575757575758
+          },
+          "text_sparse": {
+            "pages": 4,
+            "text_next_score": 44.779411764705884,
+            "text_recall": 0.4722222222222222,
+            "micro_cer": 0.8048128342245989,
+            "micro_wer": 0.8
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "text/text_dense__de",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.04445495388980847,
+            "wer": 0.07491289198606271,
+            "character_totals": {
+              "hits": 4063,
+              "substitutions": 60,
+              "deletions": 106,
+              "insertions": 22
+            },
+            "word_totals": {
+              "hits": 538,
+              "substitutions": 23,
+              "deletions": 13,
+              "insertions": 7
+            },
+            "reference_characters": 4229,
+            "hypothesis_characters": 4145,
+            "text_next_score": 36.99999999999999,
+            "text_recall": 0.9013333333333333,
+            "text_order": 1.0
+          },
+          "latency_seconds": 4.837604400003329
+        },
+        {
+          "id": "text/text_dense__leaflet",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.17760210803689064,
+            "wer": 0.13405797101449277,
+            "character_totals": {
+              "hits": 3177,
+              "substitutions": 61,
+              "deletions": 557,
+              "insertions": 56
+            },
+            "word_totals": {
+              "hits": 497,
+              "substitutions": 21,
+              "deletions": 34,
+              "insertions": 19
+            },
+            "reference_characters": 3795,
+            "hypothesis_characters": 3294,
+            "text_next_score": 41.07259528130671,
+            "text_recall": 0.9219600725952813,
+            "text_order": 1.0
+          },
+          "latency_seconds": 3.90789210004732
+        },
+        {
+          "id": "text/text_dense__paper_cn_trad",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.29554655870445345,
+            "wer": 2.4766355140186915,
+            "character_totals": {
+              "hits": 4342,
+              "substitutions": 223,
+              "deletions": 622,
+              "insertions": 688
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 99,
+              "deletions": 0,
+              "insertions": 166
+            },
+            "reference_characters": 5187,
+            "hypothesis_characters": 5253,
+            "text_next_score": 39.93273542600897,
+            "text_recall": 0.9504484304932735,
+            "text_order": 0.9025713611700873
+          },
+          "latency_seconds": 6.016649999888614
+        },
+        {
+          "id": "text/text_dense__underline",
+          "category": "text_dense",
+          "metrics": {
+            "cer": 0.2894736842105263,
+            "wer": 1.1904761904761905,
+            "character_totals": {
+              "hits": 1338,
+              "substitutions": 72,
+              "deletions": 376,
+              "insertions": 69
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 41,
+              "deletions": 0,
+              "insertions": 9
+            },
+            "reference_characters": 1786,
+            "hypothesis_characters": 1479,
+            "text_next_score": 54.397476340694006,
+            "text_recall": 0.9865930599369085,
+            "text_order": 0.9640287769784173
+          },
+          "latency_seconds": 2.9197511998936534
+        },
+        {
+          "id": "text/text_handwritting__address",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.14754098360655737,
+            "wer": 0.5925925925925926,
+            "character_totals": {
+              "hits": 107,
+              "substitutions": 8,
+              "deletions": 7,
+              "insertions": 3
+            },
+            "word_totals": {
+              "hits": 12,
+              "substitutions": 11,
+              "deletions": 4,
+              "insertions": 1
+            },
+            "reference_characters": 122,
+            "hypothesis_characters": 118,
+            "text_next_score": 46.90476190476191,
+            "text_recall": 0.6190476190476191,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.10314689995721
+        },
+        {
+          "id": "text/text_handwritting__impossible",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.8525535420098846,
+            "wer": 0.9940119760479041,
+            "character_totals": {
+              "hits": 179,
+              "substitutions": 53,
+              "deletions": 982,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 61,
+              "deletions": 105,
+              "insertions": 0
+            },
+            "reference_characters": 1214,
+            "hypothesis_characters": 232,
+            "text_next_score": 0.0,
+            "text_recall": 0.027777777777777776,
+            "text_order": 0.75
+          },
+          "latency_seconds": 2.629022400127724
+        },
+        {
+          "id": "text/text_handwritting__manualunderline",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.12097516099356026,
+            "wer": 0.23222748815165878,
+            "character_totals": {
+              "hits": 1919,
+              "substitutions": 32,
+              "deletions": 223,
+              "insertions": 8
+            },
+            "word_totals": {
+              "hits": 327,
+              "substitutions": 35,
+              "deletions": 60,
+              "insertions": 3
+            },
+            "reference_characters": 2174,
+            "hypothesis_characters": 1959,
+            "text_next_score": 0.0,
+            "text_recall": 0.9093333333333333,
+            "text_order": 0.9970674486803519
+          },
+          "latency_seconds": 3.7785353001672775
+        },
+        {
+          "id": "text/text_handwritting__signatures",
+          "category": "text_handwritting",
+          "metrics": {
+            "cer": 0.540587219343696,
+            "wer": 0.6863905325443787,
+            "character_totals": {
+              "hits": 621,
+              "substitutions": 180,
+              "deletions": 357,
+              "insertions": 89
+            },
+            "word_totals": {
+              "hits": 70,
+              "substitutions": 56,
+              "deletions": 43,
+              "insertions": 17
+            },
+            "reference_characters": 1158,
+            "hypothesis_characters": 890,
+            "text_next_score": 0.0,
+            "text_recall": 0.6303030303030303,
+            "text_order": 0.7788461538461539
+          },
+          "latency_seconds": 2.134321699850261
+        },
+        {
+          "id": "text/text_misc__2pages",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.1524186188013386,
+            "wer": 0.12611377655928718,
+            "character_totals": {
+              "hits": 8913,
+              "substitutions": 10,
+              "deletions": 938,
+              "insertions": 555
+            },
+            "word_totals": {
+              "hits": 1351,
+              "substitutions": 19,
+              "deletions": 89,
+              "insertions": 76
+            },
+            "reference_characters": 9861,
+            "hypothesis_characters": 9478,
+            "text_next_score": 59.100942126514134,
+            "text_recall": 0.9690444145356663,
+            "text_order": 0.9617524339360223
+          },
+          "latency_seconds": 6.25462120003067
+        },
+        {
+          "id": "text/text_misc__ikea3",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.6812355536877496,
+            "wer": 0.8433734939759037,
+            "character_totals": {
+              "hits": 1969,
+              "substitutions": 1911,
+              "deletions": 879,
+              "insertions": 452
+            },
+            "word_totals": {
+              "hits": 213,
+              "substitutions": 353,
+              "deletions": 98,
+              "insertions": 109
+            },
+            "reference_characters": 4759,
+            "hypothesis_characters": 4332,
+            "text_next_score": 20.96969111097745,
+            "text_recall": 0.9715568862275449,
+            "text_order": 0.49302325581395345
+          },
+          "latency_seconds": 5.420591900125146
+        },
+        {
+          "id": "text/text_misc__json",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.3201900237529691,
+            "wer": 0.7388535031847133,
+            "character_totals": {
+              "hits": 1450,
+              "substitutions": 7,
+              "deletions": 648,
+              "insertions": 19
+            },
+            "word_totals": {
+              "hits": 51,
+              "substitutions": 31,
+              "deletions": 75,
+              "insertions": 10
+            },
+            "reference_characters": 2105,
+            "hypothesis_characters": 1476,
+            "text_next_score": 55.548539193398994,
+            "text_recall": 0.635,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.4998245001770556
+        },
+        {
+          "id": "text/text_misc__mangle",
+          "category": "text_misc",
+          "metrics": {
+            "cer": 0.07414721723518851,
+            "wer": 0.16457286432160803,
+            "character_totals": {
+              "hits": 5166,
+              "substitutions": 179,
+              "deletions": 225,
+              "insertions": 9
+            },
+            "word_totals": {
+              "hits": 668,
+              "substitutions": 108,
+              "deletions": 20,
+              "insertions": 3
+            },
+            "reference_characters": 5570,
+            "hypothesis_characters": 5354,
+            "text_next_score": 17.826086956521735,
+            "text_recall": 0.8608695652173913,
+            "text_order": 0.9985569985569985
+          },
+          "latency_seconds": 4.451203499920666
+        },
+        {
+          "id": "text/text_multicolumns__3colP",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.08158584534731324,
+            "wer": 0.1619047619047619,
+            "character_totals": {
+              "hits": 2847,
+              "substitutions": 27,
+              "deletions": 178,
+              "insertions": 44
+            },
+            "word_totals": {
+              "hits": 367,
+              "substitutions": 35,
+              "deletions": 18,
+              "insertions": 15
+            },
+            "reference_characters": 3052,
+            "hypothesis_characters": 2918,
+            "text_next_score": 31.430919877063822,
+            "text_recall": 0.9138755980861244,
+            "text_order": 1.0
+          },
+          "latency_seconds": 3.4989507999271154
+        },
+        {
+          "id": "text/text_multicolumns__3colceo",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.035629453681710214,
+            "wer": 0.046235138705416116,
+            "character_totals": {
+              "hits": 4904,
+              "substitutions": 10,
+              "deletions": 138,
+              "insertions": 32
+            },
+            "word_totals": {
+              "hits": 732,
+              "substitutions": 14,
+              "deletions": 11,
+              "insertions": 10
+            },
+            "reference_characters": 5052,
+            "hypothesis_characters": 4946,
+            "text_next_score": 78.83204134366926,
+            "text_recall": 0.9832041343669251,
+            "text_order": 1.0
+          },
+          "latency_seconds": 4.427699799882248
+        },
+        {
+          "id": "text/text_multicolumns__article",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.29284934497816595,
+            "wer": 0.41523809523809524,
+            "character_totals": {
+              "hits": 2950,
+              "substitutions": 597,
+              "deletions": 117,
+              "insertions": 359
+            },
+            "word_totals": {
+              "hits": 434,
+              "substitutions": 23,
+              "deletions": 68,
+              "insertions": 127
+            },
+            "reference_characters": 3664,
+            "hypothesis_characters": 3906,
+            "text_next_score": 3.3333333333333384,
+            "text_recall": 0.875,
+            "text_order": 0.8647619047619047
+          },
+          "latency_seconds": 4.0859201001003385
+        },
+        {
+          "id": "text/text_multicolumns__pap_2col",
+          "category": "text_multicolumns",
+          "metrics": {
+            "cer": 0.06012269938650307,
+            "wer": 0.11267605633802817,
+            "character_totals": {
+              "hits": 5413,
+              "substitutions": 29,
+              "deletions": 263,
+              "insertions": 51
+            },
+            "word_totals": {
+              "hits": 709,
+              "substitutions": 57,
+              "deletions": 15,
+              "insertions": 16
+            },
+            "reference_characters": 5705,
+            "hypothesis_characters": 5493,
+            "text_next_score": 12.122448979591837,
+            "text_recall": 0.9642857142857143,
+            "text_order": 0.9973404255319149
+          },
+          "latency_seconds": 4.538979399949312
+        },
+        {
+          "id": "text/text_multilang__arabic",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2744489289040671,
+            "wer": 0.43418467583497056,
+            "character_totals": {
+              "hits": 2641,
+              "substitutions": 122,
+              "deletions": 458,
+              "insertions": 304
+            },
+            "word_totals": {
+              "hits": 341,
+              "substitutions": 109,
+              "deletions": 59,
+              "insertions": 53
+            },
+            "reference_characters": 3221,
+            "hypothesis_characters": 3067,
+            "text_next_score": 0.0,
+            "text_recall": 0.7972166998011928,
+            "text_order": 0.9027431421446384
+          },
+          "latency_seconds": 2.4957465000916272
+        },
+        {
+          "id": "text/text_multilang__french2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.3089979074633806,
+            "wer": 0.37632776934749623,
+            "character_totals": {
+              "hits": 3159,
+              "substitutions": 979,
+              "deletions": 163,
+              "insertions": 187
+            },
+            "word_totals": {
+              "hits": 532,
+              "substitutions": 8,
+              "deletions": 119,
+              "insertions": 121
+            },
+            "reference_characters": 4301,
+            "hypothesis_characters": 4325,
+            "text_next_score": 90.14693295292439,
+            "text_recall": 0.9971469329529244,
+            "text_order": 0.8166189111747851
+          },
+          "latency_seconds": 3.721697699977085
+        },
+        {
+          "id": "text/text_multilang__khazak",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2019370460048426,
+            "wer": 0.664179104477612,
+            "character_totals": {
+              "hits": 3431,
+              "substitutions": 473,
+              "deletions": 226,
+              "insertions": 135
+            },
+            "word_totals": {
+              "hits": 210,
+              "substitutions": 304,
+              "deletions": 22,
+              "insertions": 30
+            },
+            "reference_characters": 4130,
+            "hypothesis_characters": 4039,
+            "text_next_score": 0.0,
+            "text_recall": 0.42395437262357416,
+            "text_order": 0.9819819819819819
+          },
+          "latency_seconds": 4.044453199952841
+        },
+        {
+          "id": "text/text_multilang__korean2",
+          "category": "text_multilang",
+          "metrics": {
+            "cer": 0.2377952755905512,
+            "wer": 0.9428571428571428,
+            "character_totals": {
+              "hits": 498,
+              "substitutions": 13,
+              "deletions": 124,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 38,
+              "deletions": 94,
+              "insertions": 0
+            },
+            "reference_characters": 635,
+            "hypothesis_characters": 525,
+            "text_next_score": 20.893736639229743,
+            "text_recall": 0.48507462686567165,
+            "text_order": 0.9714285714285714
+          },
+          "latency_seconds": 3.1574467001482844
+        },
+        {
+          "id": "text/text_ocr__guyana",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.25170068027210885,
+            "wer": 0.24024024024024024,
+            "character_totals": {
+              "hits": 1788,
+              "substitutions": 217,
+              "deletions": 53,
+              "insertions": 248
+            },
+            "word_totals": {
+              "hits": 288,
+              "substitutions": 24,
+              "deletions": 21,
+              "insertions": 35
+            },
+            "reference_characters": 2058,
+            "hypothesis_characters": 2253,
+            "text_next_score": 67.24485034314229,
+            "text_recall": 0.9759036144578314,
+            "text_order": 0.9444444444444444
+          },
+          "latency_seconds": 2.6688241998199373
+        },
+        {
+          "id": "text/text_ocr__plow",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.010043041606886656,
+            "wer": 0.03619909502262444,
+            "character_totals": {
+              "hits": 1390,
+              "substitutions": 3,
+              "deletions": 1,
+              "insertions": 10
+            },
+            "word_totals": {
+              "hits": 216,
+              "substitutions": 5,
+              "deletions": 0,
+              "insertions": 3
+            },
+            "reference_characters": 1394,
+            "hypothesis_characters": 1403,
+            "text_next_score": 78.0,
+            "text_recall": 0.9954954954954955,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.0247663999907672
+        },
+        {
+          "id": "text/text_ocr__polishlike",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.03695745595186936,
+            "wer": 0.20298507462686566,
+            "character_totals": {
+              "hits": 2248,
+              "substitutions": 43,
+              "deletions": 36,
+              "insertions": 7
+            },
+            "word_totals": {
+              "hits": 269,
+              "substitutions": 48,
+              "deletions": 18,
+              "insertions": 2
+            },
+            "reference_characters": 2327,
+            "hypothesis_characters": 2298,
+            "text_next_score": 0.0,
+            "text_recall": 0.8688046647230321,
+            "text_order": 1.0
+          },
+          "latency_seconds": 3.0715835001319647
+        },
+        {
+          "id": "text/text_ocr__routier",
+          "category": "text_ocr",
+          "metrics": {
+            "cer": 0.1865671641791045,
+            "wer": 0.2754491017964072,
+            "character_totals": {
+              "hits": 995,
+              "substitutions": 16,
+              "deletions": 195,
+              "insertions": 14
+            },
+            "word_totals": {
+              "hits": 124,
+              "substitutions": 18,
+              "deletions": 25,
+              "insertions": 3
+            },
+            "reference_characters": 1206,
+            "hypothesis_characters": 1025,
+            "text_next_score": 13.999999999999996,
+            "text_recall": 0.8152866242038217,
+            "text_order": 0.9921875
+          },
+          "latency_seconds": 1.872191800037399
+        },
+        {
+          "id": "text/text_simple__motivational",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.08761552680221811,
+            "wer": 0.1223529411764706,
+            "character_totals": {
+              "hits": 2491,
+              "substitutions": 43,
+              "deletions": 171,
+              "insertions": 23
+            },
+            "word_totals": {
+              "hits": 384,
+              "substitutions": 39,
+              "deletions": 2,
+              "insertions": 11
+            },
+            "reference_characters": 2705,
+            "hypothesis_characters": 2557,
+            "text_next_score": 82.63075722092114,
+            "text_recall": 0.9906542056074766,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.4129546999465674
+        },
+        {
+          "id": "text/text_simple__numberedline",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.03410404624277456,
+            "wer": 0.04741379310344827,
+            "character_totals": {
+              "hits": 1671,
+              "substitutions": 2,
+              "deletions": 57,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 222,
+              "substitutions": 4,
+              "deletions": 6,
+              "insertions": 1
+            },
+            "reference_characters": 1730,
+            "hypothesis_characters": 1673,
+            "text_next_score": 65.0,
+            "text_recall": 0.9658119658119658,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.4599121999926865
+        },
+        {
+          "id": "text/text_simple__offering",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.015915667631252583,
+            "wer": 0.03324468085106383,
+            "character_totals": {
+              "hits": 4761,
+              "substitutions": 17,
+              "deletions": 60,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 727,
+              "substitutions": 20,
+              "deletions": 5,
+              "insertions": 0
+            },
+            "reference_characters": 4838,
+            "hypothesis_characters": 4778,
+            "text_next_score": 91.99211238865125,
+            "text_recall": 0.9986666666666667,
+            "text_order": 1.0
+          },
+          "latency_seconds": 3.283351199934259
+        },
+        {
+          "id": "text/text_simple__qmarks",
+          "category": "text_simple",
+          "metrics": {
+            "cer": 0.006756756756756757,
+            "wer": 0.029045643153526972,
+            "character_totals": {
+              "hits": 1764,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 234,
+              "substitutions": 3,
+              "deletions": 4,
+              "insertions": 0
+            },
+            "reference_characters": 1776,
+            "hypothesis_characters": 1764,
+            "text_next_score": 93.02983037629168,
+            "text_recall": 0.9910714285714286,
+            "text_order": 1.0
+          },
+          "latency_seconds": 2.200583799974993
+        },
+        {
+          "id": "text/text_sparse__blank",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 150,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 12,
+              "insertions": 0
+            },
+            "reference_characters": 150,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 1.3292292000260204
+        },
+        {
+          "id": "text/text_sparse__conductivity",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 0.4573643410852713,
+            "wer": 0.45454545454545453,
+            "character_totals": {
+              "hits": 74,
+              "substitutions": 0,
+              "deletions": 55,
+              "insertions": 4
+            },
+            "word_totals": {
+              "hits": 8,
+              "substitutions": 0,
+              "deletions": 3,
+              "insertions": 2
+            },
+            "reference_characters": 129,
+            "hypothesis_characters": 78,
+            "text_next_score": 79.11764705882352,
+            "text_recall": 0.8888888888888888,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.729083300102502
+        },
+        {
+          "id": "text/text_sparse__guide",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 1.0,
+            "wer": 1.0,
+            "character_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 92,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 0,
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0
+            },
+            "reference_characters": 92,
+            "hypothesis_characters": 0,
+            "text_next_score": 0.0,
+            "text_recall": 0.0,
+            "text_order": null
+          },
+          "latency_seconds": 0.6101455998141319
+        },
+        {
+          "id": "text/text_sparse__qa",
+          "category": "text_sparse",
+          "metrics": {
+            "cer": 0.0,
+            "wer": 0.0,
+            "character_totals": {
+              "hits": 3,
+              "substitutions": 0,
+              "deletions": 0,
+              "insertions": 0
+            },
+            "word_totals": {
+              "hits": 1,
+              "substitutions": 0,
+              "deletions": 0,
+              "insertions": 0
+            },
+            "reference_characters": 3,
+            "hypothesis_characters": 3,
+            "text_next_score": 100.0,
+            "text_recall": 1.0,
+            "text_order": 1.0
+          },
+          "latency_seconds": 1.6924588000401855
+        }
+      ]
+    }
+  },
+  "quality_output_parity": {
+    "cpu": {
+      "total_pages": 32,
+      "byte_identical_pages": 32,
+      "maximum_absolute_page_score_difference": 0.0
+    },
+    "hybrid": {
+      "total_pages": 32,
+      "byte_identical_pages": 32,
+      "maximum_absolute_page_score_difference": 0.0
+    },
+    "directml": {
+      "total_pages": 32,
+      "byte_identical_pages": 8,
+      "maximum_absolute_page_score_difference": 100.0
+    }
+  },
+  "performance_output_parity": {
+    "cpu": {
+      "total_pages": 8,
+      "byte_identical_pages": 8
+    },
+    "hybrid": {
+      "total_pages": 8,
+      "byte_identical_pages": 8
+    },
+    "directml": {
+      "total_pages": 8,
+      "byte_identical_pages": 1
+    }
+  }
+}

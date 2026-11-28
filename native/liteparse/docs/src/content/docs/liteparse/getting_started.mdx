@@ -1,0 +1,99 @@
+---
+title: Getting Started
+description: Install LiteParse and parse your first document in under a minute.
+sidebar:
+  order: 1
+---
+
+LiteParse is available for Node.js, Python, and as a standalone Rust binary. 
+
+All versions (except WASM) ship the same CLI and core library capabilities.
+
+## Installation
+
+<Tabs>
+<TabItem label="Node.js / TypeScript" value="node">
+
+
+```bash
+npm i -g @llamaindex/liteparse
+```
+</TabItem>
+<TabItem label="Python" value="python">
+
+```bash
+pip install liteparse
+```
+</TabItem>
+<TabItem label="Rust" value="rust">
+
+```bash
+cargo install liteparse
+```
+
+</TabItem>
+<TabItem label="Browser (WASM)" value="wasm">
+
+```bash
+npm i @llamaindex/liteparse-wasm
+```
+
+Since the WASM package is designed for browser usage, it does not include the `lit` CLI command. Instead, you can use the exported functions directly from JavaScript to parse documents in the browser environment.
+
+For full browser usage and limitations, see the [WASM package guide](/liteparse/guides/browser-usage/).
+</TabItem>
+</Tabs>
+
+## Quick start
+
+Once installed, parse from the command line:
+
+```bash
+# Parse a PDF and print text to stdout
+lit parse document.pdf
+
+# Save output to a file
+lit parse document.pdf -o output.txt
+
+# Get structured JSON with bounding boxes
+lit parse document.pdf --format json -o output.json
+
+# Render to Markdown (headings, tables, lists, images, links)
+lit parse document.pdf --format markdown -o output.md
+
+# Parse only specific pages
+lit parse document.pdf --target-pages "1-5,10,15-20"
+
+# Improve your parsing with OCRia-nano-1 (local OCR, table and layout models)
+lit models pull ocria-nano
+lit parse document.pdf
+```
+
+### Batch parsing
+
+Parse an entire directory of documents at once:
+
+```bash
+lit batch-parse ./pdfs ./outputs
+```
+
+### Screenshots
+
+Generate page images from a PDF for LLM agents or visual workflows:
+
+```bash
+lit screenshot document.pdf -o ./screenshots
+```
+
+## Next steps
+
+- [Markdown output](/liteparse/guides/markdown/): Render documents to clean, structured Markdown.
+- [Extraction options](/liteparse/guides/extraction/): Opt in to embedded images, vector graphics, annotations, form fields, and structure trees.
+- [Library usage](/liteparse/guides/library-usage/): Use LiteParse programmatically from TypeScript or Python.
+- [OCRia-nano-1](/liteparse/guides/ocria-nano/): LiteParse's own OCR, table and layout models, for scans and tables.
+- [OCR configuration](/liteparse/guides/ocr/): Configure OCRia-nano-1, Tesseract, use an external OCR server, or bring your own.
+- [Multi-format support](/liteparse/guides/multi-format/): Parse DOCX, XLSX, PPTX, images, and more.
+- [Document complexity](/liteparse/guides/complexity/): Check whether a document needs OCR / heavy processing before parsing, and route accordingly.
+- [Browser usage (WASM)](/liteparse/guides/browser-usage/): Run LiteParse entirely in the browser.
+- [Agent skill](/liteparse/guides/agent-skill/): Add LiteParse as a skill for coding agents.
+- [CLI reference](/liteparse/cli-reference/): Complete command and option reference.
